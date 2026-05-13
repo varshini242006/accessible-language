@@ -1,0 +1,29 @@
+{
+  "name": "accessible-language-learning-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Accessible Language Learning Platform - Full Stack",
+  "scripts": {
+    "start": "echo 'Use npm start in frontend/ or backend/'",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:5002"
+}

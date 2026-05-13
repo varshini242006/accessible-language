@@ -1,0 +1,50 @@
+.DS_Store
+.venv/
+.env
+./node_modules
+node_modules
+
+# Logs
+*.log
+
+# Local/dev tools & backups
+/tools/
+/tools/*.json
+/tools/*.log
+*.backup
+*.sql
+
+# Local editor/session
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Ignore local env files in subprojects
+backend/.env
+frontend/.env
+backend/.env.test
+backend/.env.local
+frontend/.env.test
+frontend/.env.local
+*.local
+*.cache
+*.tmp
+*.swp
+*.bak
+*.log
+*.pid
+*.seed
+*.sqlite
+*.sqlite3
+*.tgz
+*.coverage
+*.env.*
+*.envrc
+*.history
+*.yarn*
+*.npm*
+*.lock
+__pycache__/
+*.pyc
+*.pyo
+*.ipynb_checkpoints
